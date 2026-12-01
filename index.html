@@ -1,11 +1,18 @@
 <!doctype html>
-<html lang="en" data-title-ru="Unfolday — планер на каждый день">
+<html lang="en" data-title-ru="Unfolday — офлайн-планер задач, привычек и целей">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Unfolday is an offline-first Android planner for tasks, habits, goals, focus sessions, and daily progress.">
+  <meta name="application-name" content="Unfolday">
+  <meta name="description" content="Unfolday is an offline-first productivity planner for Android. Manage tasks, track habits and goals, and optionally sync planner records through Google Drive.">
+  <meta property="og:site_name" content="Unfolday">
+  <meta property="og:title" content="Unfolday — Offline-first productivity planner for Android">
+  <meta property="og:description" content="Manage tasks, track habits and goals, and optionally sync planner records through Google Drive.">
+  <meta property="og:url" content="https://crok-03.github.io/unfolday-website/">
+  <meta property="og:type" content="website">
   <meta name="theme-color" content="#061b1c">
-  <title>Unfolday — Your daily planner</title>
+  <title>Unfolday — Offline-first productivity planner for Android</title>
+  <link rel="canonical" href="https://crok-03.github.io/unfolday-website/">
   <link rel="icon" href="./assets/app-icon.png" type="image/png">
   <link rel="stylesheet" href="./assets/site.css">
   <script src="./assets/site.js" defer></script>
@@ -17,7 +24,7 @@
       <a class="brand" href="./index.html" data-local-page><img src="./assets/app-icon.png" width="36" height="36" alt="">Unfolday</a>
       <nav class="site-nav">
         <a href="./index.html" data-local-page aria-current="page"><span lang="en">Home</span><span lang="ru">Главная</span></a>
-        <a href="./privacy.html" data-local-page><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a>
+        <a href="./privacy.html" data-local-page><span lang="en">Privacy Policy</span><span lang="ru">Конфиденциальность</span></a>
         <a href="./support.html" data-local-page><span lang="en">Support</span><span lang="ru">Поддержка</span></a>
       </nav>
       <div class="languages">
@@ -30,25 +37,21 @@
     <section class="hero">
       <div class="shell hero-content">
         <img class="hero-mark" src="./assets/app-icon.png" width="76" height="76" alt="">
+        <p class="eyebrow"><span lang="en">Productivity planner for Android</span><span lang="ru">Планер для Android</span></p>
+        <h1>Unfolday</h1>
         <div lang="en">
-          <p class="eyebrow">Unfolday · Android planner</p>
-          <h1>Make room for <em>what matters.</em></h1>
-          <p class="hero-description">Plan your day, make time to focus, and see how small steps add up. Build habits and work toward goals with Goldie by your side.</p>
+          <p class="hero-description">Unfolday is an offline-first productivity planner, task manager, habit tracker, and goal tracker for Android. Plan your day, set reminders, and track your progress without an internet connection or a Google Account.</p>
           <div class="actions">
             <a class="button button-gold" href="#features">Explore features</a>
-            <a class="button button-quiet" href="./support.html" data-local-page>Get support</a>
+            <a class="button button-quiet" href="./privacy.html" data-local-page>Privacy Policy</a>
           </div>
-          <p class="release-note">Unfolday is preparing for its Android release.</p>
         </div>
         <div lang="ru">
-          <p class="eyebrow">Unfolday · Планер для Android</p>
-          <h1>Найдите место <em>для важного.</em></h1>
-          <p class="hero-description">Планируйте день, выделяйте время на работу без отвлечений и замечайте свой прогресс. Развивайте привычки и двигайтесь к целям вместе с Голди.</p>
+          <p class="hero-description">Unfolday — офлайн-планер для Android с управлением задачами и отслеживанием привычек и целей. Планируйте день, ставьте напоминания и следите за прогрессом без интернета и аккаунта Google.</p>
           <div class="actions">
             <a class="button button-gold" href="#features">Возможности</a>
-            <a class="button button-quiet" href="./support.html" data-local-page>Поддержка</a>
+            <a class="button button-quiet" href="./privacy.html" data-local-page>Политика конфиденциальности</a>
           </div>
-          <p class="release-note">Unfolday готовится к выпуску на Android.</p>
         </div>
       </div>
     </section>
@@ -87,8 +90,8 @@
         <h3 lang="ru">Работает офлайн</h3><p lang="ru">Планируйте дела, отмечайте привычки и смотрите прогресс без интернета и аккаунта Unfolday.</p>
       </section>
       <section class="info-panel">
-        <h3 lang="en">Optional Google Drive sync</h3><p lang="en">Connect a Google Account to synchronize supported planner data across your devices and restore it on a new one.</p>
-        <h3 lang="ru">Синхронизация через Google Drive</h3><p lang="ru">Подключите аккаунт Google по желанию, чтобы синхронизировать поддерживаемые данные планера и восстановить их на новом устройстве.</p>
+        <h3 lang="en">Optional Google Drive sync</h3><p lang="en">If you connect a Google Account, Unfolday uses Google Sign-In to authorize sync. It uses the Google Drive API to read and update snapshots of your planner records in its private app folder so you can sync across devices and restore your data. This access is limited to Unfolday’s own app data.</p>
+        <h3 lang="ru">Синхронизация через Google Drive по желанию</h3><p lang="ru">При подключении аккаунта Google Unfolday использует вход через Google для авторизации синхронизации. Google Drive API нужен, чтобы читать и обновлять снимки записей планера в закрытой папке приложения, синхронизировать их между устройствами и восстанавливать данные. Доступ ограничен данными самого Unfolday.</p>
         <a href="./privacy.html#google-sync" data-local-page><span lang="en">How sync handles your data</span><span lang="ru">Как Sync работает с данными</span></a>
       </section>
     </div>
@@ -99,6 +102,7 @@
       <nav class="footer-nav">
         <a href="./privacy.html" data-local-page><span lang="en">Privacy policy</span><span lang="ru">Политика конфиденциальности</span></a>
         <a href="./support.html" data-local-page><span lang="en">Support</span><span lang="ru">Поддержка</span></a>
+        <a href="mailto:vesper.union.crow@gmail.com">vesper.union.crow@gmail.com</a>
       </nav>
     </div>
   </footer>

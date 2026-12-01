@@ -21,6 +21,8 @@ a { color: var(--gold); text-underline-offset: .22em; }
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
 html[data-language='en'] [lang='ru'], html[data-language='ru'] [lang='en'] { display: none !important; }
+html:not([data-language]) .languages { display: none; }
+html:not([data-language]) .hero-content > [lang='ru'] { margin-top: 1.5rem; }
 .shell { width: min(100% - 3rem, var(--max-width)); margin-inline: auto; }
 .skip-link { position: absolute; top: .75rem; left: .75rem; z-index: 3; transform: translateY(-200%); }
 .skip-link:focus { transform: none; }
@@ -45,8 +47,6 @@ html[data-language='en'] [lang='ru'], html[data-language='ru'] [lang='en'] { dis
 h1, h2, h3, p { margin-top: 0; }
 .hero h1, .document-hero h1, .section-title { font-family: var(--serif); font-weight: 400; line-height: 1.07; letter-spacing: -.035em; }
 .hero h1 { max-width: 12ch; font-size: clamp(3rem, 7.2vw, 6.2rem); margin-bottom: 1.3rem; }
-.hero h1 em { color: var(--gold); font-weight: inherit; }
-.hero [lang='ru'] h1 { max-width: 14ch; }
 .hero-description { max-width: 34rem; color: #e0ebe5; font-size: clamp(1rem, 2vw, 1.2rem); margin-bottom: 1.65rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .58rem 1.15rem; border: 1px solid transparent; border-radius: .5rem; font-weight: 700; text-decoration: none; }
@@ -54,7 +54,6 @@ h1, h2, h3, p { margin-top: 0; }
 .button-gold:hover { background: #f8d7a5; }
 .button-quiet { color: var(--ink); border-color: #b8cbc67a; background: #061b1c95; }
 .button-quiet:hover { border-color: var(--gold); }
-.release-note { color: #c1d3cd; margin: 1rem 0 0; font-size: .91rem; }
 
 .features { padding-block: 3.5rem 4rem; }
 .section-title { font-size: clamp(2rem, 4.2vw, 3.3rem); margin-bottom: 1.5rem; }
