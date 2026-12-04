@@ -40,6 +40,7 @@
         <nav>
           <a href="#bugs"><span lang="en">Report a bug</span><span lang="ru">Сообщить об ошибке</span></a>
           <a href="#sync"><span lang="en">Troubleshoot sync</span><span lang="ru">Проблемы с Sync</span></a>
+          <a href="#profiles"><span lang="en">Switch and recover local profiles</span><span lang="ru">Смена и восстановление профилей</span></a>
           <a href="#restore"><span lang="en">Restore data</span><span lang="ru">Восстановить данные</span></a>
           <a href="#google-access"><span lang="en">Manage Google access</span><span lang="ru">Управлять доступом Google</span></a>
           <a href="#delete-data"><span lang="en">Delete data</span><span lang="ru">Удалить данные</span></a>
@@ -78,37 +79,49 @@
             <p>Снимки Unfolday лежат в скрытой папке приложения. В общем списке файлов Google Drive они не отображаются.</p>
           </div>
         </section>
+        <section id="profiles">
+          <div lang="en">
+            <h2>Switch profiles and find records after an update</h2>
+            <p>In Android 1.0.0+4, open <strong>Profile → Settings → Google Sync → Choose account</strong>. Choose the Google account that owns the data you want to open, or select a guest or recovery profile under <strong>Local profiles</strong>. Saved local profiles can be opened offline. Switching keeps the previous profile and its unsynced changes on this device. Each Google account opens its own dataset. Switching between Google accounts never merges their records.</p>
+            <p>If you see a recovery message after updating, choose <strong>Open my local data</strong>. To return later, follow the path above and select <strong>Local profiles → Local recovery profile</strong>. This profile holds old records, including changes that had not synced, when Unfolday could not verify the old database’s owner. It stays on this device and does not sync to Google. You can open a separate Google profile and leave those records where they are.</p>
+            <p>When opening a new Google profile from guest mode, link the guest data only if you intend to move it to that profile. Opening the Google profile separately leaves guest records on the device. If the Google account already has cloud records, the app requests separate approval before merging them with guest data. <a href="./privacy.html#profiles" data-local-page>Read the privacy policy on local profiles</a>.</p>
+          </div>
+          <div lang="ru">
+            <h2>Смена профиля и поиск записей после обновления</h2>
+            <p>В версии Android 1.0.0+4 откройте <strong>Профиль → Настройки → Google-синхронизация → Выбрать аккаунт</strong>. Выберите аккаунт Google, которому принадлежат нужные данные, или откройте гостевой профиль либо профиль восстановления в разделе <strong>Локальные профили</strong>. Сохранённые локальные профили доступны без интернета. При смене профиля прежний профиль и его неотправленные изменения остаются на устройстве. У каждого аккаунта Google свой набор данных. При переключении между аккаунтами их записи не объединяются.</p>
+            <p>Если после обновления появится сообщение о восстановлении, нажмите <strong>Открыть мои данные</strong>. Чтобы вернуться к записям позднее, откройте указанный выше экран и выберите <strong>Локальные профили → Локальный профиль восстановления</strong>. В этом профиле остаются прежние записи и неотправленные изменения, если Unfolday не смог установить владельца старой базы. Профиль хранится на устройстве и не синхронизируется с Google. Можно открыть отдельный профиль Google и сохранить прежние записи на месте.</p>
+            <p>При открытии нового профиля Google из гостевого режима связывайте гостевые данные только в том случае, если хотите перенести их в этот профиль. Если открыть профиль Google отдельно, гостевые записи останутся на устройстве. При наличии облачных записей в аккаунте приложение запросит отдельное согласие на их объединение с гостевыми. <a href="./privacy.html#profiles" data-local-page>О локальных профилях в политике конфиденциальности</a>.</p>
+          </div>
+        </section>
         <section id="restore">
           <div lang="en">
             <h2>Restore data on another device</h2>
             <ol>
               <li>If you still have your old device, keep its app data and check that sync completed successfully before changing installations.</li>
-              <li>On the new device, open Google Sync in Unfolday and connect the same Google Account. Wait for the first synchronization to finish.</li>
-              <li>If both the device and Drive contain planner data, review the merge prompt. Approve it only if you intend to combine both sets of data.</li>
+              <li>On the new device, open <strong>Profile → Settings → Google Sync → Choose account</strong> and sign in to the same Google account. If prompted, open its Google profile separately to keep any guest data in place. Wait for the first synchronization to finish.</li>
               <li>Check your tasks, habits, goals, and progress before removing anything from your previous device. When you reconnect, verify device settings such as notifications separately.</li>
             </ol>
-            <p>Available cloud data depends on what successfully synced. <strong>Android release 1.0.0+1</strong> allows Android system backup and restore, depending on the device and backup settings. <strong>Android release 1.0.0+2</strong> disables system backup and excludes Unfolday’s data from standard Android transfers. Manufacturer migration tools can behave differently, and older backups may still exist. For a planned move, check Google Sync on the old device before you switch. If expected data is missing, keep any existing copies and contact support. <a href="./privacy.html#security" data-local-page>About Android backups</a></p>
+            <p>Available cloud data depends on what successfully synced. <strong>Android release 1.0.0+1</strong> allows Android system backup and restore, depending on the device and backup settings. <strong>Starting with Android release 1.0.0+2,</strong> Unfolday disables system backup and excludes Unfolday’s data from standard Android transfers. Manufacturer migration tools can behave differently, and older backups may still exist. For a planned move, check Google Sync on the old device before you switch. If expected data is missing, keep any existing copies and contact support. <a href="./privacy.html#security" data-local-page>About Android backups</a></p>
           </div>
           <div lang="ru">
             <h2>Восстановить данные на другом устройстве</h2>
             <ol>
               <li>Если прежнее устройство доступно, сохраните его данные и проверьте, что синхронизация завершилась успешно, прежде чем переходить на новое устройство.</li>
-              <li>На новом устройстве откройте синхронизацию Google в Unfolday и подключите тот же аккаунт. Дождитесь завершения первой синхронизации.</li>
-              <li>Если записи есть и на устройстве, и в Drive, прочитайте запрос на объединение. Подтверждайте его, только если хотите объединить оба набора данных.</li>
+              <li>На новом устройстве откройте <strong>Профиль → Настройки → Google-синхронизация → Выбрать аккаунт</strong> и войдите в тот же аккаунт Google. Если приложение спросит, откройте профиль Google отдельно, чтобы сохранить гостевые данные на месте. Дождитесь завершения первой синхронизации.</li>
               <li>Проверьте задачи, привычки, цели и прогресс перед удалением чего-либо на прежнем устройстве. После подключения отдельно проверьте параметры устройства, например настройки уведомлений.</li>
             </ol>
-            <p>В облаке доступны данные, которые успели синхронизироваться. <strong>Версия Android 1.0.0+1</strong> допускает системное резервирование и восстановление в зависимости от устройства и настроек. <strong>Версия Android 1.0.0+2</strong> отключает системное резервирование и исключает данные Unfolday из стандартного переноса Android. Программы переноса производителей могут работать иначе, а прежние копии могут сохраниться. Если вы планируете переход, проверьте Google Sync на прежнем устройстве. Если нужных данных нет, сохраните существующие копии и обратитесь в поддержку. <a href="./privacy.html#security" data-local-page>О резервных копиях Android</a></p>
+            <p>В облаке доступны данные, которые успели синхронизироваться. <strong>Версия Android 1.0.0+1</strong> допускает системное резервирование и восстановление в зависимости от устройства и настроек. <strong>Начиная с версии Android 1.0.0+2</strong> Unfolday отключает системное резервирование и исключает данные Unfolday из стандартного переноса Android. Программы переноса производителей могут работать иначе, а прежние копии могут сохраниться. Если вы планируете переход, проверьте Google Sync на прежнем устройстве. Если нужных данных нет, сохраните существующие копии и обратитесь в поддержку. <a href="./privacy.html#security" data-local-page>О резервных копиях Android</a></p>
           </div>
         </section>
         <section id="google-access">
           <div lang="en">
             <h2>Manage Google authorization</h2>
-            <p>In Google Sync settings, choose <strong>Disconnect synchronization</strong> to stop sync and sign out of Google in Unfolday. Choose <strong>Revoke Google access</strong> to also ask Google to withdraw permission. If you are offline or the request fails, review or remove the connection in your <a href="https://myaccount.google.com/connections?hl=en">Google Account connections</a>. Removing authorization can affect other installations using the same Google Account.</p>
+            <p>In Google Sync settings, choose <strong>Disconnect synchronization</strong> to pause sync for the selected profile while keeping its association with the Google account. Choose <strong>Revoke Google access</strong> to also ask Google to withdraw permission. If you are offline or the request fails, review or remove the connection in your <a href="https://myaccount.google.com/connections?hl=en">Google Account connections</a>. Removing authorization can affect other installations using the same Google Account.</p>
             <p>Disconnecting or revoking access leaves your planner data and existing snapshots in place.</p>
           </div>
           <div lang="ru">
             <h2>Управлять разрешением Google</h2>
-            <p>В настройках Google Sync выберите <strong>Отключить синхронизацию</strong>, чтобы остановить Sync и выйти из Google в Unfolday. Выберите <strong>Отозвать доступ Google</strong>, чтобы также запросить отзыв разрешения. Если нет интернета или запрос не удался, проверьте или удалите подключение в разделе <a href="https://myaccount.google.com/connections?hl=ru">«Связи с приложениями» аккаунта Google</a>. Отзыв разрешения может повлиять на другие установки с тем же аккаунтом Google.</p>
+            <p>В настройках Google Sync выберите <strong>Отключить синхронизацию</strong>, чтобы приостановить обмен для выбранного профиля и сохранить его привязку к аккаунту Google. Выберите <strong>Отозвать доступ Google</strong>, чтобы также запросить отзыв разрешения. Если нет интернета или запрос не удался, проверьте или удалите подключение в разделе <a href="https://myaccount.google.com/connections?hl=ru">«Связи с приложениями» аккаунта Google</a>. Отзыв разрешения может повлиять на другие установки с тем же аккаунтом Google.</p>
             <p>Отключение и отзыв доступа сохраняют данные планера и существующие снимки.</p>
           </div>
         </section>
@@ -118,7 +131,7 @@
             <p class="warning"><strong>Before deleting.</strong> These steps can permanently remove your tasks, habits, history, and progress. Check which devices and backups hold the data you want to keep. If you only want to stop syncing, disconnect Google Sync instead.</p>
             <h3>Remove data from this device</h3>
             <ol>
-              <li>In Unfolday, disconnect Google Sync if it is enabled.</li>
+              <li>Before clearing storage, check the last successful sync for each Google profile whose data you want to keep. Clearing storage removes every local profile, including guest and recovery records, and all in-app safety copies.</li>
               <li>In Android Settings, open <strong>Apps → Unfolday → Storage → Clear storage</strong> or <strong>Clear data</strong>. Labels may differ by device. Confirm only when you intend to remove the entire local app data.</li>
               <li>Repeat on other devices only if you want to remove their local copies too. Review Android system backups separately in your device’s backup service.</li>
             </ol>
@@ -135,7 +148,7 @@
             <p class="warning"><strong>Перед удалением.</strong> Эти действия могут безвозвратно удалить задачи, привычки, историю и прогресс. Проверьте, на каких устройствах и в каких копиях есть данные, которые хотите сохранить. Чтобы просто остановить синхронизацию, воспользуйтесь отключением Google Sync.</p>
             <h3>Удалить данные с этого устройства</h3>
             <ol>
-              <li>Отключите синхронизацию Google в Unfolday, если она включена.</li>
+              <li>Перед очисткой проверьте дату последней успешной синхронизации для каждого профиля Google, данные которого хотите сохранить. Очистка удаляет все локальные профили, включая гостевые записи и записи восстановления, а также все страховочные копии приложения.</li>
               <li>В настройках Android откройте <strong>Приложения → Unfolday → Хранилище → Очистить хранилище</strong> или <strong>Очистить данные</strong>. Названия могут отличаться. Подтверждайте действие, только если хотите удалить все локальные данные приложения.</li>
               <li>Повторяйте это на других устройствах, только если хотите удалить и их копии. Системные резервные копии проверьте отдельно в сервисе резервирования Android.</li>
             </ol>
